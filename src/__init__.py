@@ -1,0 +1,1 @@
+"""StudyAI core package."""
